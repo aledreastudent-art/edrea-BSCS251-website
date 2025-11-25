@@ -1,0 +1,70 @@
+.body {
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 1px;
+    background-color: #6b4747;
+    text-align: center;
+    text-decoration: dotted;
+    text-wrap: var(hsl(198, 17%, 89%));
+    color: #7757aa;
+    font-size: larger;
+    padding: auto;
+    font-weight: bolder;  
+}
+
+.title {
+    text-align: center;
+    margin-top: 0;
+    font-style: oblique;
+    background-attachment: fixed;
+    background-color: rgb(141, 204, 233);
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bolder;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #796262;
+}
+
+.card {
+    width: 280px;
+    background: #741414;
+    border: 1px solid #f7f2f0;
+    border-radius: 20px;
+    padding: 3px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(65, 5, 177, 0.1);
+    color:rgb(176, 176, 231);
+}
+
+.profile-img {
+    width: 200px;
+    height: 190px;
+    border: 5px solid #e0e9e1;
+    justify-content: center;
+}
+
+.card h2 {
+    margin-top: 5px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card p {
+    font-size: 12px;
+    color: #ece3e3;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.footer {
+    color:rgb(153, 57, 57);
+    font-family: 'Times New Roman', Times, serif;
+    border-bottom: #8568df;
+    font-size: larger;
+    font-weight:bolder;
+    padding: 200px;
+}
